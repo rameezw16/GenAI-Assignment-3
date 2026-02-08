@@ -24,7 +24,7 @@ A Streamlit-based application designed to assist developers in identifying secur
 1.  **Clone the Repository**
     ```bash
     git clone <repository-url>
-    cd GenAI-Assignment-3
+    cd <repository-name>
     ```
 
 2.  **Create a Virtual Environment (Optional but Recommended)**
